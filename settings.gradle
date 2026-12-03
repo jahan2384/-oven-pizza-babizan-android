@@ -12,5 +12,6 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "OVEN PIZZA BABIZAN"
+
+rootProject.name = "OVEN-PIZZA-BABIZAN-android"
 include(":app")
